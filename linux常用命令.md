@@ -1,8 +1,8 @@
 * ls     (list 显示当前目录下文件和目录 ls -l 详细显示 =ll )
 ```
-[~]# ls [-aAdfFhilRS](root@linux)目录名称 
-[~]# ls [--color={none,auto,always}](root@linux)目录名称 
-[~]# ls [--full-time](root@linux)目录名称 
+[root@linux ~]# ls [-aAdfFhilRS] 目录名称 
+[root@linux ~]# ls [--color={none,auto,always}] 目录名称 
+[root@linux ~]# ls [--full-time] 目录名称 
 参数： 
 -a ：全部的档案，连同隐藏档( 开头为 . 的档案) 一起列出来～ 
 -A ：全部的档案，连同隐藏档，但不包括 . 与 .. 这两个目录，一起列出来～ 
@@ -27,7 +27,7 @@
 ```
 * cat 由第一行开始显示档案内容 
 ```
-[~]# cat [-AEnTv](root@linux)
+[root@linux ~]# cat [-AEnTv] 
 参数： 
 -A ：相当于 -vET 的整合参数，可列出一些特殊字符～ 
 -E ：将结尾的断行字符 $ 显示出来； 
@@ -38,7 +38,7 @@
 * tac 从最后一行开始显示，可以看出 tac 是 cat 的倒着写！
 * nl 显示的时候，顺道输出行号！ 
 ```
-[~]# nl [-bnw](root@linux)档案 
+[root@linux ~]# nl [-bnw] 档案 
 参数： 
 -b ：指定行号指定的方式，主要有两种： 
 -b a ：表示不论是否为空行，也同样列出行号； 
@@ -70,14 +70,14 @@ q ：离开 less 这个程序；
 ```
 * head 只看头几行 
 ```
-[~]# head [-n number](root@linux)档案 
+[root@linux ~]# head [-n number] 档案 
 参数： 
 -n ：后面接数字，代表显示几行的意思      
 ```
 * tail 只看尾巴几行   tail -200f logfile2 ( 显示日志最后 200 行 )
 * od 以二进制的方式读取档案内容！ 
-```
-[~]# od [-t TYPE](root@linux)档案 
+``` 
+[root@linux ~]# od [-t TYPE] 档案 
 参数： 
 -t ：后面可以接各种『类型 (TYPE)』的输出，例如： 
 a ：利用预设的字符来输出； 
@@ -113,7 +113,7 @@ x[size] ：利用十六进制(hexadecimal)来输出数据，每个整数占用 s
 ```
 * rmdir
 ```
-[~]# rmdir [-p](root@linux)目录名称 
+[root@linux ~]# rmdir [-p] 目录名称 
 参数： 
 -p ：连同上层『空的』目录也一起删除      
 ```
@@ -138,8 +138,8 @@ x[size] ：利用十六进制(hexadecimal)来输出数据，每个整数占用 s
 mv file1  /home/haowen/ 
 # 将文件名改为 filenew1 
 mv file1 filenew1 
-[~]# mv [-fiu](root@linux)source destination 
-[~]# mv [options](root@linux)source1 source2 source3 .... directory 
+[root@linux ~]# mv [-fiu] source destination 
+[root@linux ~]# mv [options] source1 source2 source3 .... directory 
 参数： 
 -f ：force 强制的意思，强制直接移动而不询问； 
 -i ：若目标档案 (destination) 已经存在时，就会询问是否覆盖！ 
@@ -152,8 +152,8 @@ mv file1 filenew1
           cp -r dir1 /home/haowen/ 
           cp file1 ./file2 复制文件并改名)
  
-[~]# cp [-adfilprsu](root@linux)来源档(source) 目的檔(destination) 
-[~]# cp [options](root@linux)source1 source2 source3 .... directory 
+[root@linux ~]# cp [-adfilprsu] 来源档(source) 目的檔(destination) 
+[root@linux ~]# cp [options] source1 source2 source3 .... directory 
 参数： 
 -a ：相当于 -pdr 的意思； 
 -d ：若来源文件为连结文件的属性(link file)，则复制连结文件属性而非档案本身； 
@@ -168,7 +168,7 @@ mv file1 filenew1
 
 * rm     ( rm file1 ,rm -r dir1,rm -rf dir2 删除文件或目录, f不提示输入y )
 ```
-[~]# rm [-fir](root@linux)档案或目录 
+[root@linux ~]# rm [-fir] 档案或目录 
 参数： 
 -f ：就是 force 的意思，强制移除； 
 -i ：互动模式，在删除前会询问使用者是否动作 
@@ -176,7 +176,7 @@ mv file1 filenew1
 ```
 * touch 建立一个空的档案,将某个档案日期修订为目前 (mtime 与 atime) 
 ```
-[~]# touch [-acdmt](root@linux)档案 
+[root@linux ~]# touch [-acdmt] 档案 
 参数： 
 -a ：仅修订 access time； 
 -c ：仅修改时间，而不建立档案；
@@ -188,13 +188,13 @@ mv file1 filenew1
 
 * which (寻找『执行档』) 这个指令是根据『PATH』这个环境变量所规范的路径，去搜寻『执行档』的档名
 ```
-[~]# which [-a](root@linux)command 
+[root@linux ~]# which [-a] command 
 参数： 
 -a ：将所有可以找到的指令均列出，而不止第一个被找到的指令名称      
 ```
 * whereis (从数据库寻找特定档案)
 ```
-[~]# whereis [-bmsu](root@linux)档案或目录名 
+[root@linux ~]# whereis [-bmsu] 档案或目录名 
 参数： 
 -b :只找 binary 的档案 
 -m :只找在说明文件 manual 路径下的档案 
@@ -261,8 +261,8 @@ killall  programe1
  ```
 * 增加环境变量
 ```
-[~](root@linux) echo $PATH        
-[~](root@linux) PATH="$PATH":/root      
+[root@linux ~]# echo $PATH        
+[root@linux ~]# PATH="$PATH":/root      
 ``` 
 * env  显示系统的一些环境变量 
 * set  显示系统的所有变量 
@@ -332,7 +332,7 @@ killall  programe1
 * cat /proc/filesystems  查看Linux目前已启用的档案系统
 * type 查询某个指令是来自于外部指令(指的是其它非 bash 套件所提供的指令) 或是内建在 bash 当中的指令
 ```
-[~]# type [-tpa](root@linux)name 
+[root@linux ~]# type [-tpa] name 
 参数： 
 ：不加任何参数时，则 type 会显示出那个 name 是外部指令还是 bash 内建的指令！ 
 -t ：当加入 -t 参数时，type 会将 name 以底下这些字眼显示出他的意义： 
@@ -412,8 +412,8 @@ this i
 ```
 　　使用权限:所有使用者 
 　　使用方式:ln [options] source dist,其中 option 的格式为:
-　　[[-S backup-suffix] [-V {numbered,existing,simple}](-bdfinsvF])
-　　[[--version] [--](--help])
+　　[-bdfinsvF] [-S backup-suffix] [-V {numbered,existing,simple}] 
+　　[--help] [--version] [--] 
 
 　　说明:Linux/Unix 档案系统中,有所谓的连结(link),我们可以将其视为档案的别名,而连结又可分为两种:硬连结(hard link)与软连结(symbolic link),硬连结的意思是一个档案可以有多个名称,而软连结的方式则是产生一个特殊的档案,该档案的内容是指向另一个档案的位置。硬连结是存在同一个档案系统中,而软连结却可以跨越不同的档案系统。 
 
@@ -431,7 +431,7 @@ this i
 * 名称:at 
 ```
 　　使用权限:所有使用者 
-　　使用方式:at -V [queue] [-f file] [-mldbv](-q)TIME 
+　　使用方式:at -V [-q queue] [-f file] [-mldbv] TIME 
 　　说明:at 可以让使用者指定在 TIME 这个特定时刻执行某个程式或指令,TIME 的格式是 HH:MM其中的 HH 为小时,MM 为分钟,甚至你也可以指定 am, pm, midnight, noon, teatime(就是下午 4 点锺)等口语词。 
 　　如果想要指定超过一天内的时间,则可以用 MMDDYY 或者 MM/DD/YY 的格式,其中 MM 是分钟,DD 是第几日,YY 是指年份。另外,使用者甚至也可以使用像是 now + 时间间隔来弹性指定时间,其中的时间间隔可以是 minutes, hours, days, weeks 
 　　另外,使用者也可指定 today 或 tomorrow 来表示今天或明天。当指定了时间并按下 enter 之后,at 会进入交谈模式并要求输入指令或程式,当你输入完后按下 ctrl+D 即可完成所有动作,至于执行的结果将会寄回你的帐号中。
@@ -458,7 +458,7 @@ this i
 * 名称：cal 
 ```
 　　使用权限：所有使用者 
-　　使用方式：cal [[month [year]](-mjy])
+　　使用方式：cal [-mjy] [month [year]] 
 　　说明： 
 　　显示日历。若只有一个参数,则代表年份(1-9999),显示该年的年历。年份必须全部写出：``cal 89\ 将不会是显示 1989 年的年历。使用两个参数,则表示月份及年份。若没有参数则显示这个月的月历。 
 　　1752 年 9 月第 3 日起改用西洋新历,因这时大部份的国家都采用新历,有 10 天被去除,所以该月份的月历有些不同。在此之前为西洋旧历。 
@@ -468,23 +468,23 @@ this i
 　　-y:显示今年年历。 
 　　范例： 
 　　cal:显示本月的月历。
-　　[/root](root@mylinux) date 
+　　[root@mylinux /root]# date 
 　　Tue Aug 15 08:00:18 CST 2000 
-　　[/root](root@mylinux) cal 
+　　[root@mylinux /root]# cal 
 　　...
 
 　　cal 2001:显示公元 2001 年年历。
-　　[/root](root@mylinux) cal 2001 
+　　[root@mylinux /root]# cal 2001 
 　　...
 
     cal 5 2001:显示公元 2001 年 5 月月历。
-　　[/root](root@mylinux) cal 5 2001 
+　　[root@mylinux /root]# cal 5 2001 
 ```
 * 名称:crontab 
 ```
 　　使用权限:所有使用者 
 　　使用方式:
-　　crontab [-u user ] filecrontab [ -u user ](){ -l | -r | -e } 
+　　crontab [ -u user ] filecrontab [ -u user ] { -l | -r | -e } 
 　　说明:
 　　crontab 是用来让使用者在固定时间或固定间隔执行程式之用,换句话说,也就是类似使用者的时程表。-u user 是指设定指定 user 的时程表,这个前提是你必须要有其权限(比如说是 root)才能够指定他人的时程表。如果不使用 -u user 的话,就是表示设定自己的时程表。 
 　　参数:
@@ -521,7 +521,7 @@ this i
 * 名称:sleep 
 ```
 　　使用权限:所有使用者 
-　　使用方式:sleep [[--version] number[smhd](--help])
+　　使用方式:sleep [--help] [--version] number[smhd] 
 　　说明:sleep 可以用来将目前动作延迟一段时间 
 　　参数说明:
 　　--help:显示辅助讯息 
@@ -535,7 +535,7 @@ this i
 
 　　名称： finger 
 　　使用权限： 所有使用者 
-　　使用方式： finger [user[@address](options])
+　　使用方式： finger [options] user[@address] 
 　　说明：finger 可以让使用者查询一些其他使用者的资料。
     范例：下列指令可以查询本机管理员的资料： 
 　　finger root 
