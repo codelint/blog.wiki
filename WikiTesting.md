@@ -18,5 +18,6 @@ _斜体_
 `***`
 ***
 
-[[my internal link|WikiTesting]]
+* [[my internal link|WikiTesting]]
+* [[out link|http://baidu.com]]
 
