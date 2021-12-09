@@ -14,11 +14,10 @@ function viewDir()
     fi
     if [ -d "$file" ]
     then
-      echo "$prefix* [$name]($name-home)"
+      echo "$prefix* [**$name**]($name-home)"
       viewDir "$file" "  $prefix" | sed '/[hH]ome)/d' | sed 's@^  @@' | tee "$file/$name-home.md" | sed 's@^@  @'
     fi
   done
 }
 viewDir . > Home.md
 ```
-
