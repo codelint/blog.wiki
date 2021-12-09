@@ -14,8 +14,8 @@ function viewDir()
     fi
     if [ -d "$file" ]
     then
-      echo "$prefix* [$name]($name.home)"
-      viewDir "$file" "  $prefix"
+      echo "$prefix* [$name]($name-home)"
+      viewDir "$file" "  $prefix" | sed 's@^  @@' | tee "$file/$name-home.wiki" | sed 's@^@  @'
     fi
   done
 }
