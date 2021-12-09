@@ -7,7 +7,7 @@ function viewDir()
   for file in "$path"/*
   do 
     name=${file##*/}
-    name=${name%%.*}
+    name=${name%.*}
     if [ -f "$file" ]
     then
       echo "$prefix* [$name]($name)"
