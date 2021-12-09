@@ -1,6 +1,7 @@
 * [Home](Home)
 * [**Network**](Network-home)
   * [在Linux安装DHCP服务器](在Linux安装DHCP服务器)
+* [Nginx日志常用分析命令](Nginx日志常用分析命令)
 * [**Server**](Server-home)
   * [在ubuntu18.04上编译安装nginx](在ubuntu18.04上编译安装nginx)
 * [**Swift相关**](Swift相关-home)
