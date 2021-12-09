@@ -4,8 +4,7 @@
 awk '{print $1}' access.log | sort -n | uniq | wc -l
 ```
 查看某一时间段的IP访问量(4-5点)
-```
-#!bash
+```bash
 grep "07/Apr/2017:0[4-5]" access.log | awk '{print $1}' | sort | uniq -c| sort -nr | wc -l  
 ```
 查看访问最频繁的前100个IP
@@ -50,7 +49,6 @@ awk '{print $4}' access.log |cut -c 14-18|sort|uniq -c|sort -nr|head -n 100
 #### 每小时请求量统计
 统计每小时的请求数,top100的时间点(精确到小时)
 ```
-#!bash
 awk '{print $4}' access.log |cut -c 14-15|sort|uniq -c|sort -nr|head -n 100
 ```
 ### 性能分析
