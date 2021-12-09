@@ -6,5 +6,6 @@
   * [在ubuntu18.04上编译安装nginx](在ubuntu18.04上编译安装nginx)
 * [**Swift相关**](Swift相关-home)
   * [一些swift相关的库](一些swift相关的库)
+* [linux常用命令](linux常用命令)
 * [**misc**](misc-home)
   * [自动生成HomeWiki页](自动生成HomeWiki页)
