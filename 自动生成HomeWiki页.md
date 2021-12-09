@@ -1,8 +1,24 @@
 ```bash
-
-
- \
-| sed '/^\[Home\]/d;/^\[_.*/d' \
-| sed 's@^@* @' > Home.md
+function viewDir()
+{
+  local path=$1
+  local prefix="$2"
+  local name=""
+  for file in "$path"/*
+  do 
+    name=${file##*/}
+    name=${name%%.*}
+    if [ -f "$file" ]
+    then
+      echo "$prefix* [$name]($name)"
+    fi
+    if [ -d "$file" ]
+    then
+      echo "$prefix* $name"
+      viewDir "$file" "  $prefix"
+    fi
+  done
+}
+viewDir . > Home.md
 ```
 
