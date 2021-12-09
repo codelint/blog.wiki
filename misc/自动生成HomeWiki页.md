@@ -19,6 +19,6 @@ function viewDir()
     fi
   done
 }
-viewDir . > Home.md
+viewDir . | sed '/[hH]ome)/d'> Home.md
 ```
 
