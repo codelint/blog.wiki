@@ -1,2 +1,1 @@
-* [server-home](server-home)
 * [在ubuntu18](在ubuntu18)
