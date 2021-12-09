@@ -14,7 +14,7 @@ function viewDir()
     fi
     if [ -d "$file" ]
     then
-      echo "$prefix* $name"
+      echo "$prefix* [$name]($name.home)"
       viewDir "$file" "  $prefix"
     fi
   done
