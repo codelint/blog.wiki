@@ -88,4 +88,5 @@ print(matchs.count)
 * vim中使用正则表达式: https://blog.csdn.net/zhengqijun_/article/details/81012932
 * vim正则与perl正则区别：https://www.shuzhiduo.com/A/QV5Z61Z45y/
 * vim魔法转义：http://vimregex.com/#metacharacters
+* PHP正则表达式：https://www.runoob.com/regexp/regexp-tutorial.html
 
