@@ -1,4 +1,3 @@
-* [-home](-home)
 * [Home](Home)
 * [**Network**](Network-home)
   * [在Linux安装DHCP服务器](在Linux安装DHCP服务器)
