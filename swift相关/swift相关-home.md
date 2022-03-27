@@ -1,3 +1,5 @@
 * [SWIFT正则表达式](SWIFT正则表达式)
+* [String正则匹配扩展例子](String正则匹配扩展例子)
 * [Swiftui中List的两侧白边如何消除](Swiftui中List的两侧白边如何消除)
 * [一些swift相关的库](一些swift相关的库)
+* [一个滑动操作按钮的例子](一个滑动操作按钮的例子)
