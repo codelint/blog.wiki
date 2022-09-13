@@ -86,6 +86,7 @@ sudo iptables -t nat -A OUTPUT -d any -j DNAT --to-destination 172.16.0.1
 sudo iptables -F
 sudo iptables -t nat -F
 sudo iptables --table nat --list
+sudo iptables --list
 ```
 
 ## 参考
